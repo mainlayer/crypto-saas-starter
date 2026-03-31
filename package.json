@@ -11,7 +11,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@mainlayer/sdk": "^1.0.0",
+    "@mainlayer/sdk": "github:mainlayer/mainlayer-js",
     "jose": "^5.6.0",
     "next": "^14.2.0",
     "react": "^18.3.0",
